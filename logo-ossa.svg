@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 120" role="img" aria-label="OSSA logo">
+  <!-- Mark: a long bone in its most reduced form — two joints, one shaft.
+       Also reads as two locations, connected. -->
+  <g stroke="#111417" stroke-width="9" fill="none">
+    <circle cx="34" cy="60" r="21"/>
+    <circle cx="118" cy="60" r="21"/>
+    <line x1="59" y1="60" x2="93" y2="60" stroke-linecap="round"/>
+  </g>
+  <text x="176" y="79" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif"
+        font-size="58" font-weight="800" letter-spacing="10" fill="#111417">OSSA</text>
+  <!-- Accent variant: set circles' stroke to #D52B1E -->
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 120" role="img" aria-label="TENEO logo">
+  <!-- Mark: a cradle holding a form intact — teneo, "I hold, I preserve".
+       Support without intervention. -->
+  <g>
+    <path d="M 20 54 A 26 26 0 0 0 72 54" stroke="#14524A" stroke-width="7"
+          fill="none" stroke-linecap="round"/>
+    <circle cx="46" cy="50" r="10" fill="#14524A"/>
+  </g>
+  <text x="118" y="76" font-family="Archivo, 'Helvetica Neue', Helvetica, Arial, sans-serif"
+        font-size="52" font-weight="300" letter-spacing="22" fill="#12211F">TENEO</text>
+</svg>
