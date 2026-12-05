@@ -2,3 +2,6 @@
 aaa5796c91ea6c25.jpeg
 *.ai
 26-10-22_Lum_Visitenkarte_Bilici.svg
+
+# Local previews for feedback, not part of the site
+_feedback/
