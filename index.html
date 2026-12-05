@@ -26,7 +26,13 @@
       <a class="nl" href="#gelenke" data-i18n="nav_joints">Gelenke</a>
       <a class="nl" href="#person" data-i18n="nav_about">Zur Person</a>
       <a class="nl" href="#kontakt" data-i18n="nav_contact">Kontakt</a>
-      <button class="lang" id="langBtn" type="button" lang="en" aria-label="English">EN</button>
+      <select class="lang" id="langSel" aria-label="Sprache, Language, Langue, Lingua, Dil">
+        <option value="de" lang="de">DE</option>
+        <option value="en" lang="en">EN</option>
+        <option value="fr" lang="fr">FR</option>
+        <option value="it" lang="it">IT</option>
+        <option value="tr" lang="tr">TR</option>
+      </select>
       <a class="btn" href="#termin" data-i18n="nav_book">Termin</a>
     </nav>
   </div>
@@ -109,7 +115,7 @@
       </div></details></li>
       <li><details><summary data-i18n="j3_t">Hand und Handgelenk</summary><div>
         <p data-i18n="j3_p1">Brüche am Handgelenk nach einem Sturz auf die ausgestreckte Hand, Arthrose am Daumensattelgelenk, Sehnenscheidenentzündungen, ein Karpaltunnelsyndrom mit nächtlich eingeschlafenen Fingern, ein Schnappfinger oder ein Morbus Dupuytren, bei dem sich die Finger zunehmend krümmen.</p>
-        <p data-i18n="j3_p2">Viele Handgelenkbrüche heilen im Gips gut aus. Ich kontrolliere die Stellung im Röntgenbild und plane die Übungen danach. Einige Eingriffe führe ich selbst durch: die Karpaltunnelspaltung, die Operation des Schnappfingers und die Operation bei Morbus Dupuytren. Für andere handchirurgische Eingriffe überweise ich Sie an eine Spezialistin oder einen Spezialisten.</p>
+        <p data-i18n="j3_p2">Viele Handgelenkbrüche heilen im Gips gut aus. Ich kontrolliere die Stellung im Röntgenbild und plane die Übungen danach. Einige Eingriffe führe ich selbst ambulant durch: die Karpaltunnelspaltung, die Operation des Schnappfingers und die Operation bei Morbus Dupuytren. Für andere handchirurgische Eingriffe überweise ich Sie an eine Spezialistin oder einen Spezialisten.</p>
       </div></details></li>
       <li><details><summary data-i18n="j4_t">Hüfte</summary><div>
         <p data-i18n="j4_p1">Schmerzen in der Leiste, an der Aussenseite der Hüfte oder beim Gehen und Treppensteigen. Dahinter können Arthrose, gereizte Sehnen und Schleimbeutel an der Hüfte oder auch Beschwerden aus dem Rücken stecken.</p>
@@ -203,94 +209,6 @@
   </div>
 </footer>
 
-<script>
-// German is the page's own text; English strings replace it on demand.
-const EN = {
-  brand_sub: "Orthopaedics and Traumatology",
-  nav_services: "Services", nav_joints: "Joints", nav_about: "About", nav_contact: "Contact", nav_book: "Appointment",
-  h1: "Ortho&shy;paedic clinic in Binningen",
-  role: "Board-certified (FMH) specialist in orthopaedic surgery and traumatology of the musculoskeletal system",
-  days: "Monday and Tuesday, other days by arrangement",
-  cta: "Book an appointment", cta2: "What I treat",
-  ap_title: "My approach",
-  ap_p0: "After almost twenty years in orthopaedics and traumatology, most of them as a surgeon, I now focus on treatment without surgery. The aim is less pain, more strength and mobility and a better quality of life, adapted to your situation. If an operation is needed, I refer you to surgeons in the region who specialise in the joint concerned. I perform selected hand operations myself.",
-  ap_p1: "I set aside 30 to 45&nbsp;minutes for the first consultation, so there is enough time for your questions.",
-  ap_p2: "We go through the options, including surgery, with their chances and risks. You take part in the decision. If the treatment does not work as hoped, we change the plan.",
-  sv_title: "Services",
-  sv_lead: "The full range of orthopaedics and traumatology: every joint from the shoulder to the foot, and the spine.",
-  dx_t: "Diagnostics",
-  dx_p1: "It starts with a thorough conversation and examination. Often this alone leads to the diagnosis. I take existing reports and images into account.",
-  dx_p2: "If further tests are needed, our partner Imamed gives you an appointment directly for X-ray, CT or MRI. We then look at the images together.",
-  dx_p3: "Short questionnaires record at the start how much pain and limitation you have. That way we can later measure whether the treatment works.",
-  tx_t: "Treatment",
-  sv1_t: "Follow-up of non-operative fracture treatment", sv1_p: "Many fractures heal without surgery, in a cast, a splint or with early movement. I check the healing clinically and on X-ray until the fracture has healed.",
-  sv2_t: "Assessment and treatment of all joint pain and the spine", sv2_p: "I examine you, make the diagnosis and set the treatment, in close consultation with your family doctor.",
-  sv3_t: "Second opinion before surgery", sv3_p: "You have been advised to have an operation and are not sure? I review your reports and images and explain the options and what the studies show.",
-  sv4_t: "Interventional pain therapy and autologous therapy (PRP)", sv4_p: "Targeted injections, for example with your own blood (PRP) or with anti-inflammatory medication, done directly during the consultation.",
-  sv5_t: "Orthogeriatric care for injuries, chronic pain and declining coordination and strength", sv5_p: "For older patients: treatment after falls and fractures, bone density assessment and a plan that keeps strength and balance in everyday life.",
-  sv6_t: "Systematic measurement of quality of life with targeted questionnaires, to improve quality and tailor treatment", sv6_p: "Short standardised questionnaires show how pain, mobility and daily life change. That way we both see whether the treatment works, and change it if it does not.",
-  jt_title: "Joints and body regions",
-  jt_lead: "What you can see me for, by body region. Tap a region to read more.",
-  j1_t: "Shoulder",
-  j1_p1: "Pain when lifting the arm, when lying on the shoulder or after a fall. Common causes are irritation or tears of the rotator cuff, calcium deposits in the tendon, a frozen shoulder or osteoarthritis.",
-  j1_p2: "Many of these problems improve with targeted physiotherapy and, if needed, an injection. Fractures of the upper arm and collarbone can often be treated without surgery.",
-  j2_t: "Elbow",
-  j2_p1: "Pain with use on the outer or inner side of the elbow, known as tennis or golfer's elbow, swelling over the tip of the elbow or problems after a fall.",
-  j2_p2: "Overuse problems usually heal with rest, targeted exercises and some patience. I show you what helps healing and what slows it down.",
-  j3_t: "Hand and wrist",
-  j3_p1: "Wrist fractures after a fall onto the outstretched hand, osteoarthritis at the base of the thumb, tendon sheath inflammation, carpal tunnel syndrome with fingers going numb at night, a trigger finger or Dupuytren's disease, in which the fingers bend more and more.",
-  j3_p2: "Many wrist fractures heal well in a cast. I check the position on X-ray and plan the exercises accordingly. Some operations I perform myself: carpal tunnel release, trigger finger release and surgery for Dupuytren's disease. For other hand operations I refer you to a specialist.",
-  j4_t: "Hip",
-  j4_p1: "Pain in the groin, on the outer side of the hip or when walking and climbing stairs. Causes can be osteoarthritis, irritated tendons and bursae around the hip, or problems coming from the back.",
-  j4_p2: "Telling these apart matters, because each needs a different treatment. In osteoarthritis, exercise, strengthening and good pain management often help for a long time.",
-  j5_t: "Knee",
-  j5_p1: "Pain under load, swelling, a knee that gives way or locks. Common causes are osteoarthritis, meniscus and ligament injuries or problems at the kneecap.",
-  j5_p2: "For degenerative meniscus tears, large studies show that arthroscopy usually offers no advantage over targeted physiotherapy. I discuss with you what makes sense in your situation.",
-  j6_t: "Foot and ankle",
-  j6_p1: "Sprained ankles with ligament injury, pain at the Achilles tendon or the heel, deformities of the big toe and osteoarthritis.",
-  j6_p2: "Most ankle ligament injuries heal without surgery, with a short period of rest and early, targeted training. Insoles, suitable shoes and exercises help with many long-standing foot problems.",
-  j7_t: "Spine",
-  j7_p1: "Back and neck pain, with or without pain radiating into the arms or legs.",
-  j7_p2: "Most back pain is harmless and improves with movement and physiotherapy. What matters is recognising the few warning signs that need prompt investigation. If needed, I refer you to a spine specialist.",
-  j8_t: "Fractures",
-  j8_p1: "Fractures of the arm, hand, foot, ribs or vertebrae, after accidents or in weakened bone.",
-  j8_p2: "Many fractures heal without surgery. I follow the treatment with regular X-ray checks until it has healed. After fractures from minor falls I also assess bone density.",
-  ab_title: "About me",
-  ab_p1: "I have worked in orthopaedics and traumatology since 2007, including more than ten years as a senior consultant at the University Hospital Basel. Most recently I worked at the Laufen health centre of the Cantonal Hospital Baselland. Since November 2026 I run my own clinic within the Lum Clinic group practice in Binningen.",
-  ab_p2: "Alongside clinical work I spent many years on how to measure treatment results reliably, including a fracture registry at the University Hospital Basel. Today I use that experience to check with you whether a treatment really helps.",
-  cv1: "Board certification (FMH) in orthopaedic surgery and traumatology of the musculoskeletal system",
-  cv2: "Clinical experience in orthopaedics and traumatology since 2007, including more than ten years as senior consultant at the University Hospital Basel",
-  cv3: "Master of Advanced Studies in Data Science, ZHAW",
-  cv4: "Diploma of Advanced Studies in Collaborative Leadership in Healthcare, University of Basel and FHNW",
-  cv5: "Research and publications on treatment outcomes and fracture registries",
-  bk_title: "Book an appointment",
-  bk_ph_t: "Patients",
-  bk_ph_p: "Please call during regular office hours. Consultations are on Monday and Tuesday, other days by arrangement.",
-  bk_bring: "Please bring existing reports, X-ray or MRI images and your insurance card to your first visit.",
-  bk_gp_t: "Referring doctors",
-  bk_gp_p: "Please send referrals by HIN mail. I agree diagnosis and treatment closely with you.",
-  f_role: "Board-certified (FMH) specialist in orthopaedic surgery and traumatology",
-  ct_cpo: "Lum Clinic group practice",
-  map: "Show on map",
-  ct_emerg: "In an emergency: call&nbsp;144",
-  ft_privacy: "Privacy"
-};
-
-const original = {};
-document.querySelectorAll("[data-i18n]").forEach(el => { original[el.dataset.i18n] = el.innerHTML; });
-let lang = "de";
-
-document.getElementById("langBtn").addEventListener("click", () => {
-  lang = lang === "de" ? "en" : "de";
-  document.documentElement.lang = lang;
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const key = el.dataset.i18n;
-    el.innerHTML = (lang === "en" && EN[key]) ? EN[key] : original[key];
-  });
-  const btn = document.getElementById("langBtn");
-  btn.textContent = lang === "de" ? "EN" : "DE";
-  btn.setAttribute("aria-label", lang === "de" ? "English" : "Deutsch");
-});
-</script>
+<script src="js/i18n.js"></script>
 </body>
 </html>
